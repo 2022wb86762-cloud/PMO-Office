@@ -9,3 +9,10 @@ Project: PMO Office
 5. Mouse - 10 units
 
 Status: Initial Inventory Created
+
+## Updated Inventory
+
+6. Printers - 3 units
+7. Projectors - 2 units
+
+Status: Inventory Updated

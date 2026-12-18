@@ -1,0 +1,12 @@
+PMO OFFICE - PROJECT PLAN
+
+Project Name: PMO Office
+Objective: Centralized Project Tracking
+
+Tasks:
+1. Maintain project inventory.
+2. Track office equipment.
+3. Monitor project progress.
+4. Update project records regularly.
+
+Status: In Progress
